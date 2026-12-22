@@ -1,0 +1,9 @@
+# FastAPI 后端依赖
+# 安装：python -m pip install -r requirements.txt
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+pyjwt>=2.8
+
+# 如果以后要切换到 MySQL，再安装下面这行（当前 SQLite 不需要）
+# pymysql>=1.1
